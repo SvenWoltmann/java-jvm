@@ -1,0 +1,29 @@
+$ java -Xmx32m -Xlog:gc -cp target/classes eu.happycoders.jvm.TotalArea
+
+[0.003s][info][gc] Using G1
+[0.016s][info][gc] GC(0) Pause Young (Normal) (G1 Evacuation Pause) 5M->1M(10M) 0.244ms
+[0.018s][info][gc] GC(1) Pause Young (Normal) (G1 Evacuation Pause) 4M->1M(10M) 0.174ms
+[0.020s][info][gc] GC(2) Pause Young (Normal) (G1 Evacuation Pause) 4M->1M(10M) 0.132ms
+[0.021s][info][gc] GC(3) Pause Young (Normal) (G1 Evacuation Pause) 4M->1M(10M) 0.118ms
+[0.022s][info][gc] GC(4) Pause Young (Normal) (G1 Evacuation Pause) 4M->1M(19M) 0.129ms
+[0.025s][info][gc] GC(5) Pause Young (Normal) (G1 Evacuation Pause) 11M->1M(19M) 0.133ms
+[0.026s][info][gc] GC(6) Pause Young (Normal) (G1 Evacuation Pause) 11M->1M(19M) 0.137ms
+[0.027s][info][gc] GC(7) Pause Young (Normal) (G1 Evacuation Pause) 11M->1M(19M) 0.108ms
+[0.028s][info][gc] GC(8) Pause Young (Normal) (G1 Evacuation Pause) 11M->1M(19M) 0.113ms
+[0.029s][info][gc] GC(9) Pause Young (Normal) (G1 Evacuation Pause) 11M->1M(24M) 0.131ms
+[0.031s][info][gc] GC(10) Pause Young (Normal) (G1 Evacuation Pause) 14M->1M(24M) 0.115ms
+[0.032s][info][gc] GC(11) Pause Young (Normal) (G1 Evacuation Pause) 14M->1M(24M) 0.125ms
+[0.034s][info][gc] GC(12) Pause Young (Normal) (G1 Evacuation Pause) 14M->1M(24M) 0.112ms
+[0.035s][info][gc] GC(13) Pause Young (Normal) (G1 Evacuation Pause) 14M->1M(27M) 0.130ms
+[0.037s][info][gc] GC(14) Pause Young (Normal) (G1 Evacuation Pause) 16M->1M(27M) 0.124ms
+[0.038s][info][gc] GC(15) Pause Young (Normal) (G1 Evacuation Pause) 16M->1M(27M) 0.127ms
+[0.040s][info][gc] GC(16) Pause Young (Normal) (G1 Evacuation Pause) 16M->1M(27M) 0.093ms
+[0.041s][info][gc] GC(17) Pause Young (Normal) (G1 Evacuation Pause) 16M->1M(28M) 0.094ms
+[0.043s][info][gc] GC(18) Pause Young (Normal) (G1 Evacuation Pause) 16M->1M(28M) 0.104ms
+[0.045s][info][gc] GC(19) Pause Young (Normal) (G1 Evacuation Pause) 16M->1M(28M) 0.092ms
+[0.046s][info][gc] GC(20) Pause Young (Normal) (G1 Evacuation Pause) 16M->1M(28M) 0.082ms
+[0.048s][info][gc] GC(21) Pause Young (Normal) (G1 Evacuation Pause) 16M->1M(28M) 0.099ms
+[0.049s][info][gc] GC(22) Pause Young (Normal) (G1 Evacuation Pause) 17M->1M(29M) 0.106ms
+[0.051s][info][gc] GC(23) Pause Young (Normal) (G1 Evacuation Pause) 17M->1M(29M) 0.121ms
+[0.053s][info][gc] GC(24) Pause Young (Normal) (G1 Evacuation Pause) 17M->1M(29M) 0.080ms
+Total area: 14960000000

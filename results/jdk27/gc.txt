@@ -1,0 +1,11 @@
+$ java -Xlog:gc -cp target/classes eu.happycoders.jvm.TotalArea
+
+[0.003s][info][gc] Using G1
+[0.019s][info][gc] GC(0) Pause Young (Normal) (G1 Evacuation Pause) 9M->1M(24M) 0.278ms
+[0.022s][info][gc] GC(1) Pause Young (Normal) (G1 Evacuation Pause) 9M->1M(32M) 0.161ms
+[0.025s][info][gc] GC(2) Pause Young (Normal) (G1 Evacuation Pause) 9M->1M(96M) 0.179ms
+[0.034s][info][gc] GC(3) Pause Young (Normal) (G1 Evacuation Pause) 49M->1M(96M) 0.203ms
+[0.039s][info][gc] GC(4) Pause Young (Normal) (G1 Evacuation Pause) 49M->1M(96M) 0.182ms
+[0.044s][info][gc] GC(5) Pause Young (Normal) (G1 Evacuation Pause) 49M->1M(96M) 0.158ms
+[0.049s][info][gc] GC(6) Pause Young (Normal) (G1 Evacuation Pause) 49M->1M(288M) 0.233ms
+Total area: 14960000000
