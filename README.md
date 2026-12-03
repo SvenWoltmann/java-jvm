@@ -44,6 +44,8 @@ javap -c -cp target/classes eu.happycoders.jvm.Rectangle
 ./record-outputs.sh jdk28
 ```
 
+`results/jdk21/unsupported-class-version.txt` is the one exception: what a Java 21 JVM (21.0.2) prints when it starts the classes compiled for Java 25.
+
 
 <!-- happycoders-resources:start -->
 <!-- Generated from happycoders-website-astro/data/github-readme by scripts/content/sync-github-readmes.mjs. Edit there, not here. -->

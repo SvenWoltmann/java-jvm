@@ -1,0 +1,4 @@
+$ java -cp target/classes eu.happycoders.jvm.TotalArea
+
+Error: LinkageError occurred while loading main class eu.happycoders.jvm.TotalArea
+	java.lang.UnsupportedClassVersionError: eu/happycoders/jvm/TotalArea has been compiled by a more recent version of the Java Runtime (class file version 69.0), this version of the Java Runtime only recognizes class file versions up to 65.0
